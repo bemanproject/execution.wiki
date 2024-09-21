@@ -1,0 +1,7 @@
+Welcome to the execution26 wiki!
+
+{{Collapse top|Title}}
+===Collapsed content===
+The collapsed content can include multiple paragraphs.
+{{Notice|And even include other templates}}
+{{Collapse bottom}}
